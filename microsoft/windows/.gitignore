@@ -1,0 +1,4 @@
+win-prep-*/
+extras/
+*.iso
+*.iso.part
